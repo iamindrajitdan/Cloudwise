@@ -1,0 +1,14 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars.backup
+*.tfplan
+.terraform.lock.hcl
+crash.log
+
+# Lambda zip
+lambda_function.zip
+
+# Environment
+.env
